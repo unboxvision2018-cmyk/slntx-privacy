@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutzerklärung / Privacy Policy – SLNTX</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6faf8;
+      --card: #ffffff;
+      --text: #171d1b;
+      --muted: #4b5854;
+      --accent: #0e6b5d;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1513;
+        --card: #171d1b;
+        --text: #e2e8e5;
+        --muted: #a6b4af;
+        --accent: #86d6c4;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+      margin-bottom: 24px;
+    }
+    h1 { margin-top: 0; font-size: 2rem; }
+    h2 { color: var(--accent); margin-top: 1.6rem; font-size: 1.2rem; }
+    p, li { color: var(--text); }
+    a { color: var(--accent); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>Datenschutzerklärung – SLNTX</h1>
+      <p class="meta">Stand: November 2026 · App-Paket: <code>com.slntx.reader</code></p>
+
+      <h2>1. Grundsatz: 100 % lokal auf deinem Gerät</h2>
+      <p>
+        <strong>SLNTX</strong> ist ein lokaler RSS- und Atom-Reader. Wir erheben, speichern, verkaufen oder übertragen
+        keinerlei personenbezogene Daten auf eigene Server. Es gibt kein Nutzerkonto, keine Werbung und keine
+        Analyse- oder Tracking-Dienste.
+      </p>
+
+      <h2>2. Lokal gespeicherte Daten</h2>
+      <p>Alle von dir eingetragenen Daten verbleiben ausschließlich auf deinem Android-Gerät:</p>
+      <ul>
+        <li>Deine abonnierten RSS-/Atom-Feed-URLs und Ordner/Kategorien</li>
+        <li>Geladene Artikel, Bilder-Caches, Lesezeichen und Offline-Reader-Inhalte</li>
+        <li>Deine Darstellungs- und Leseeinstellungen (Theme, Schriftgröße, Schriftart)</li>
+      </ul>
+      <p>Du kannst diese Daten jederzeit innerhalb der App löschen oder die App deinstallieren.</p>
+
+      <h2>3. Netzwerkverbindungen zu externen Webseiten</h2>
+      <p>
+        Wenn du eine Feed-URL oder Website hinzufügst, aktualisierst oder einen Artikel im Reader-Modus öffnest,
+        stellt dein Gerät eine direkte verschlüsselte HTTPS-Verbindung zu dem von dir gewählten Website-Betreiber her,
+        um den Feed, Artikeltexte und zugehörige Bilder abzurufen. Dabei gelten die jeweiligen
+        Datenschutzbestimmungen der von dir abonnierten Webseiten.
+      </p>
+
+      <h2>4. Berechtigungen</h2>
+      <ul>
+        <li><strong>Internet &amp; Netzwerkstatus:</strong> Zum Abrufen deiner abonnierten RSS-/Atom-Feeds und Artikelbilder.</li>
+        <li><strong>OPML Import &amp; Export:</strong> Erfolgt sicher über die Android-Systemauswahl (Storage Access Framework) ohne pauschalen Speicherzugriff.</li>
+      </ul>
+
+      <h2>5. Kontakt</h2>
+      <p>
+        Bei Fragen zum Datenschutz erreichst du den Entwickler unter:<br />
+        <strong>Entwickler:</strong> Murat Caliskan<br />
+        <strong>E-Mail:</strong> <a href="mailto:unboxvision2018@gmail.com">unboxvision2018@gmail.com</a>
+      </p>
+    </div>
+
+    <div class="card" lang="en">
+      <h1>Privacy Policy – SLNTX</h1>
+      <p class="meta">Last updated: November 2026 · Package ID: <code>com.slntx.reader</code></p>
+
+      <h2>1. Local-First &amp; Zero Tracking</h2>
+      <p>
+        <strong>SLNTX</strong> is an offline-capable RSS and Atom reader. We do not collect, store, sell, or share
+        personal data on any developer-operated servers. SLNTX contains no ads, no analytics SDKs, and requires no account.
+      </p>
+
+      <h2>2. On-Device Data</h2>
+      <p>
+        Your subscriptions, categories, bookmarks, offline reader caches, and display preferences are stored strictly
+        on your device. Deleting feeds, clearing cache, or uninstalling the app removes this data.
+      </p>
+
+      <h2>3. Direct Connections to Publishers</h2>
+      <p>
+        When you subscribe to or refresh a feed, your device connects directly via HTTPS to the third-party website
+        you entered to fetch RSS/Atom XML, article content, and images. Those third-party websites are governed by
+        their own privacy policies.
+      </p>
+
+      <h2>4. Contact</h2>
+      <p>
+        For privacy inquiries, please contact:<br />
+        <strong>Developer:</strong> Murat Caliskan<br />
+        <strong>Email:</strong> <a href="mailto:unboxvision2018@gmail.com">unboxvision2018@gmail.com</a>
+      </p>
+    </div>
+  </main>
+</body>
+</html>
